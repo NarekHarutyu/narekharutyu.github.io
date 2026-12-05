@@ -65,7 +65,7 @@
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && root.classList.contains('menu-open')) setMenu(false);
   });
-  window.matchMedia('(min-width: 900px)').addEventListener('change', (event) => {
+  window.matchMedia('(min-width: 1000px)').addEventListener('change', (event) => {
     if (event.matches) setMenu(false);
   });
 

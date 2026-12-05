@@ -277,6 +277,7 @@ a:hover > .arrow-down {
 }
 
 .brand-mark {
+  flex: none;
   width: 22px;
   height: 22px;
   color: var(--accent);
@@ -383,7 +384,7 @@ a:hover > .arrow-down {
   display: none;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 999px) {
   .nav,
   .header-actions .cv-chip {
     display: none;
@@ -989,6 +990,7 @@ a:hover > .arrow-down {
   font-weight: 500;
   line-height: 1.4;
   letter-spacing: -0.005em;
+  text-wrap: pretty;
 }
 
 .row-title .sub {
@@ -1034,6 +1036,26 @@ a:hover > .arrow-down {
 
 .row-note {
   color: var(--muted);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/* the "Now" row in News, marked with the same dot as the current nav item */
+.row-when .now {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink);
+}
+
+.row-when .now::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 .row-links,
