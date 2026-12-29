@@ -440,11 +440,10 @@ a:hover > .arrow-down {
 /* Hero -------------------------------------------------------------------- */
 
 .hero {
-  padding-top: clamp(40px, 9vh, 112px);
+  padding-top: clamp(32px, 6vh, 72px);
 }
 
-/* the same 12 columns as .section-grid: the portrait sits over the section heads,
-   the text over the section bodies */
+/* the same 12 columns as .section-grid: text on the left, portrait flush right */
 .hero-grid {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -453,7 +452,7 @@ a:hover > .arrow-down {
 }
 
 .hero-text {
-  grid-column: 4 / -1;
+  grid-column: 1 / span 8;
 }
 
 .hero-name {
@@ -476,12 +475,10 @@ a:hover > .arrow-down {
   display: inline-block;
 }
 
-.hero-lede {
-  max-width: 34ch;
+.hero-bio {
   margin-top: 22px;
-  font-size: clamp(18px, 1.45vw, 21px);
-  line-height: 1.5;
-  color: var(--ink-2);
+  font-size: 17.5px;
+  line-height: 1.6;
   text-wrap: pretty;
 }
 
@@ -490,7 +487,7 @@ a:hover > .arrow-down {
   flex-wrap: wrap;
   align-items: center;
   gap: 14px 26px;
-  margin-top: 32px;
+  margin-top: 28px;
 }
 
 .hero-links a:not(.btn) {
@@ -526,7 +523,10 @@ a:hover > .arrow-down {
 }
 
 .hero-portrait {
-  grid-column: 1 / span 3;
+  grid-column: 9 / -1;
+  justify-self: end;
+  width: 100%;
+  max-width: 384px;
   padding: 12px;
 }
 
@@ -554,32 +554,22 @@ a:hover > .arrow-down {
     linear-gradient(var(--tick), var(--tick)) bottom right / 1px 14px no-repeat;
 }
 
-.hero-meta {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px 24px;
-  margin-top: clamp(40px, 8vh, 96px);
-  padding: 16px 0 20px;
-  border-top: 1px solid var(--rule);
-  font: 400 11.5px/1.5 var(--mono);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.hero-meta time {
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-}
-
 @media (max-width: 999px) {
   .hero-grid {
-    grid-template-columns: clamp(168px, 26vw, 232px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) clamp(200px, 30vw, 290px);
   }
 
   .hero-portrait,
   .hero-text {
     grid-column: auto;
+  }
+
+  .hero-portrait {
+    align-self: start;
+  }
+
+  .hero-links {
+    column-gap: 18px;
   }
 }
 
@@ -594,18 +584,10 @@ a:hover > .arrow-down {
   }
 
   .hero-portrait {
+    order: -1;
+    justify-self: start;
     width: min(168px, 46vw);
     padding: 8px;
-  }
-}
-
-@media (max-width: 640px) {
-  .hero-meta {
-    flex-wrap: wrap;
-  }
-
-  .hero-meta .hide-sm {
-    display: none;
   }
 }
 
@@ -619,22 +601,17 @@ a:hover > .arrow-down {
   }
 
   .hero-kicker,
-  .hero-lede,
-  .hero-links,
-  .hero-meta {
+  .hero-bio,
+  .hero-links {
     animation: fade-up 1s var(--ease) both;
   }
 
-  .hero-lede {
+  .hero-bio {
     animation-delay: 0.28s;
   }
 
   .hero-links {
     animation-delay: 0.38s;
-  }
-
-  .hero-meta {
-    animation-delay: 0.5s;
   }
 
   .hero-portrait {
@@ -762,14 +739,7 @@ a:hover > .arrow-down {
   }
 }
 
-/* About ------------------------------------------------------------------- */
-
-.about {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
-  gap: 40px clamp(32px, 5vw, 72px);
-  align-items: start;
-}
+/* Prose and figure plates ------------------------------------------------- */
 
 .prose {
   max-width: 60ch;
@@ -814,40 +784,6 @@ a:hover > .arrow-down {
 
 .fig-caption a {
   color: var(--ink);
-}
-
-.facts {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px var(--gap);
-  padding-top: 22px;
-  border-top: 1px solid var(--rule);
-}
-
-.facts dd {
-  margin-top: 8px;
-  font-size: 15.5px;
-  line-height: 1.5;
-}
-
-.facts dd span {
-  display: block;
-  color: var(--muted);
-}
-
-@media (max-width: 760px) {
-  .about {
-    grid-template-columns: 1fr;
-  }
-
-  .about-figure {
-    max-width: 320px;
-  }
-
-  .facts {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* Research: logo, organisation, one line, dates --------------------------- */
@@ -1517,8 +1453,6 @@ a:hover > .arrow-down {
   .site-header,
   .mobile-nav,
   .skip,
-  .about-figure,
-  .hero-meta,
   #robots,
   .pub-media,
   .lightbox {
@@ -1531,7 +1465,7 @@ a:hover > .arrow-down {
   }
 
   .hero-grid {
-    grid-template-columns: 140px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) 140px;
   }
 
   .hero-portrait,

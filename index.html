@@ -48,7 +48,6 @@
     <link rel="stylesheet" href="css/styles.css" />
 
     <script src="js/main.js" defer></script>
-    <script src="js/figures.js" defer></script>
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MEFY3QBFLL"></script>
@@ -72,6 +71,7 @@
         "email": "mailto:narek_harutyunyan@berkeley.edu",
         "sameAs": [
           "https://www.linkedin.com/in/narek-harutyunyan-428069233",
+          "https://x.com/NarekHaruty",
           "https://scholar.google.com/citations?user=p_RX_zcAAAAJ&hl=en"
         ],
         "affiliation": {
@@ -118,7 +118,6 @@
       <div class="wrap header-inner">
         <a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><mask id="brand-mark-hole"><rect width="64" height="64" fill="#fff"/><circle cx="32" cy="32" r="4.64" fill="#000"/></mask><path d="M32 32A17.98 17.98 0 0 1 14.85 8.61A29 29 0 0 1 25.11 3.83A17.98 17.98 0 0 0 32 32ZM32 32A17.98 17.98 0 0 1 36.41 3.34A29 29 0 0 1 47.04 7.21A17.98 17.98 0 0 0 32 32ZM32 32A17.98 17.98 0 0 1 55.39 14.85A29 29 0 0 1 60.17 25.11A17.98 17.98 0 0 0 32 32ZM32 32A17.98 17.98 0 0 1 60.66 36.41A29 29 0 0 1 56.79 47.04A17.98 17.98 0 0 0 32 32ZM32 32A17.98 17.98 0 0 1 49.15 55.39A29 29 0 0 1 38.89 60.17A17.98 17.98 0 0 0 32 32ZM32 32A17.98 17.98 0 0 1 27.59 60.66A29 29 0 0 1 16.96 56.79A17.98 17.98 0 0 0 32 32ZM32 32A17.98 17.98 0 0 1 8.61 49.15A29 29 0 0 1 3.83 38.89A17.98 17.98 0 0 0 32 32ZM32 32A17.98 17.98 0 0 1 3.34 27.59A29 29 0 0 1 7.21 16.96A17.98 17.98 0 0 0 32 32Z" fill="currentColor" mask="url(#brand-mark-hole)"/></svg><span>Narek Harutyunyan</span></a>
         <nav class="nav" aria-label="Sections">
-          <a href="#about">About</a>
           <a href="#news">News</a>
           <a href="#research">Research</a>
           <a href="#publications">Publications</a>
@@ -138,85 +137,42 @@
     </header>
 
     <nav class="mobile-nav" id="mobile-nav" aria-label="Sections">
-      <a href="#about">About <span>01</span></a>
-      <a href="#news">News <span>02</span></a>
-      <a href="#research">Research <span>03</span></a>
-      <a href="#publications">Publications <span>04</span></a>
-      <a href="#robots">Robots <span>05</span></a>
-      <a href="#teaching">Teaching <span>06</span></a>
-      <a href="#honors">Honors <span>07</span></a>
-      <a href="#contact">Contact <span>08</span></a>
+      <a href="#news">News <span>01</span></a>
+      <a href="#research">Research <span>02</span></a>
+      <a href="#publications">Publications <span>03</span></a>
+      <a href="#robots">Robots <span>04</span></a>
+      <a href="#teaching">Teaching <span>05</span></a>
+      <a href="#honors">Honors <span>06</span></a>
+      <a href="#contact">Contact <span>07</span></a>
       <a href="assets/Harutyunyan_Narek_CV.pdf" target="_blank" rel="noopener">CV <span>PDF ↗</span></a>
     </nav>
 
     <main id="main">
-      <!-- Hero -->
+      <!-- Hero: who I am, and the portrait -->
       <section class="hero" id="top" aria-label="Introduction">
         <div class="wrap hero-grid">
-          <figure class="hero-portrait">
-            <img src="assets/img/portrait-560.jpg" srcset="assets/img/portrait-560.jpg 560w, assets/img/portrait-1000.jpg 1000w" sizes="(max-width: 759px) 152px, 252px" width="560" height="642" alt="Portrait of Narek Harutyunyan" fetchpriority="high" decoding="async" />
-          </figure>
-
           <div class="hero-text">
-            <p class="hero-kicker eyebrow">PhD student · EECS · UC Berkeley</p>
+            <p class="hero-kicker eyebrow">Robot learning · UC Berkeley EECS</p>
 
             <h1 class="hero-name"><span class="line"><span>Narek Harutyunyan</span></span></h1>
 
-            <p class="hero-lede">I work on robot learning: policies that transfer across robot bodies, controllers whose stability can be certified, and the sim-to-real pipelines that carry both onto hardware.</p>
+            <div class="hero-bio prose">
+              <p>I'm an EECS PhD student at <strong>UC Berkeley</strong>, advised by Prof.&nbsp;<a href="https://people.eecs.berkeley.edu/~sastry/" target="_blank" rel="noopener">Shankar Sastry</a> and supported by the <strong>Berkeley Fellowship</strong>. I work on robot learning and control for quadrupeds, humanoids, drones, and mobile manipulators, from training in simulation to deployment on hardware.</p>
+              <p>Before Berkeley, I did research at <strong>Carnegie Mellon</strong> with Prof.&nbsp;<a href="https://www.gshi.me/" target="_blank" rel="noopener">Guanya Shi</a> and Prof.&nbsp;<a href="https://www.ri.cmu.edu/ri-faculty/sebastian-scherer/" target="_blank" rel="noopener">Sebastian Scherer</a>, and at <strong>Caltech</strong> with Prof.&nbsp;<a href="https://www.eas.caltech.edu/people/sjchung" target="_blank" rel="noopener">Soon-Jo Chung</a>. I earned my B.S. in Computer Engineering at <strong>Brown</strong>, working with Prof.&nbsp;<a href="https://engineering.brown.edu/people/nora-ayanian" target="_blank" rel="noopener">Nora Ayanian</a>.</p>
+            </div>
 
             <div class="hero-links">
               <a class="btn" href="assets/Harutyunyan_Narek_CV.pdf" target="_blank" rel="noopener">Curriculum vitae <span class="mono">PDF</span></a>
+              <a class="link" href="mailto:narek_harutyunyan@berkeley.edu">Email</a>
               <a class="link" href="https://scholar.google.com/citations?user=p_RX_zcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
               <a class="link" href="https://www.linkedin.com/in/narek-harutyunyan-428069233" target="_blank" rel="noopener">LinkedIn</a>
-              <a class="link" href="mailto:narek_harutyunyan@berkeley.edu">Email</a>
+              <a class="link" href="https://x.com/NarekHaruty" target="_blank" rel="noopener">X</a>
             </div>
           </div>
-        </div>
 
-        <div class="wrap">
-          <div class="hero-meta">
-            <span>Berkeley, California</span>
-            <span class="hide-sm">37.87° N, 122.26° W</span>
-            <span>Local time <time data-clock>&nbsp;</time></span>
-          </div>
-        </div>
-      </section>
-
-      <!-- About -->
-      <section class="section" id="about">
-        <div class="wrap section-grid">
-          <div class="section-head">
-            <p class="eyebrow">01</p>
-            <h2>About</h2>
-          </div>
-          <div class="section-body about">
-            <div class="prose">
-              <p>I'm a PhD student in Electrical Engineering and Computer Sciences at <strong>UC Berkeley</strong>, supported by the <strong>Berkeley Fellowship</strong>. I work where robot learning meets control: cross-embodiment visuomotor policies, reinforcement learning with certified stability, and sim-to-real transfer for legged, aerial, and mobile manipulators.</p>
-              <p>I earned my B.S. in Computer Engineering at <strong>Brown University</strong>, where I spent three years in Nora Ayanian's ACT Lab working on multi-robot systems and quadrotor swarms. I've twice been a Robotics Institute Summer Scholar at <strong>Carnegie Mellon</strong>, in Sebastian Scherer's AirLab and Guanya Shi's LeCAR Lab, and a SURF fellow at <strong>Caltech</strong> in Soon-Jo Chung's Aerospace Robotics and Control Lab.</p>
-            </div>
-            <figure class="about-figure">
-              <div class="fig-stage">
-                <canvas data-figure="lorenz" role="img" aria-label="An animated trace of the Lorenz attractor"></canvas>
-              </div>
-              <figcaption class="fig-caption">
-                <b>Fig. 0</b> — The Lorenz attractor (σ = 10, ρ = 28, β = 8/3), integrated live in your browser. See it <a class="link" href="gallery.html#lorenz">flown by a drone in a long-exposure photo</a>.
-              </figcaption>
-            </figure>
-            <dl class="facts">
-              <div>
-                <dt class="eyebrow">Now</dt>
-                <dd>Ph.D., Electrical Engineering and Computer Sciences<span>UC Berkeley · 2026 –</span></dd>
-              </div>
-              <div>
-                <dt class="eyebrow">Before</dt>
-                <dd>B.S., Computer Engineering<span>Brown University · 2022 – 2026</span></dd>
-              </div>
-              <div>
-                <dt class="eyebrow">Interests</dt>
-                <dd>Robot learning, whole-body control, sim-to-real transfer, multi-robot systems</dd>
-              </div>
-            </dl>
-          </div>
+          <figure class="hero-portrait">
+            <img src="assets/img/portrait-560.jpg" srcset="assets/img/portrait-560.jpg 560w, assets/img/portrait-1000.jpg 1000w" sizes="(max-width: 759px) 152px, (max-width: 999px) 30vw, 360px" width="560" height="642" alt="Portrait of Narek Harutyunyan" fetchpriority="high" decoding="async" />
+          </figure>
         </div>
       </section>
 
@@ -224,7 +180,7 @@
       <section class="section" id="news">
         <div class="wrap section-grid">
           <div class="section-head">
-            <p class="eyebrow">02</p>
+            <p class="eyebrow">01</p>
             <h2>News</h2>
           </div>
           <div class="section-body">
@@ -250,7 +206,7 @@
       <section class="section" id="research">
         <div class="wrap section-grid">
           <div class="section-head">
-            <p class="eyebrow">03</p>
+            <p class="eyebrow">02</p>
             <h2>Research</h2>
           </div>
           <div class="section-body">
@@ -300,7 +256,7 @@
       <section class="section" id="publications">
         <div class="wrap section-grid">
           <div class="section-head">
-            <p class="eyebrow">04</p>
+            <p class="eyebrow">03</p>
             <h2>Publications</h2>
           </div>
           <div class="section-body">
@@ -414,7 +370,7 @@
       <section class="section" id="robots">
         <div class="wrap section-grid">
           <div class="section-head">
-            <p class="eyebrow">05</p>
+            <p class="eyebrow">04</p>
             <h2>Robots</h2>
           </div>
           <div class="section-body">
@@ -469,7 +425,7 @@
       <section class="section" id="teaching">
         <div class="wrap section-grid">
           <div class="section-head">
-            <p class="eyebrow">06</p>
+            <p class="eyebrow">05</p>
             <h2>Teaching</h2>
           </div>
           <div class="section-body">
@@ -504,7 +460,7 @@
       <section class="section" id="honors">
         <div class="wrap section-grid">
           <div class="section-head">
-            <p class="eyebrow">07</p>
+            <p class="eyebrow">06</p>
             <h2>Honors</h2>
           </div>
           <div class="section-body">
@@ -558,7 +514,7 @@
       <section class="section" id="contact">
         <div class="wrap section-grid">
           <div class="section-head">
-            <p class="eyebrow">08</p>
+            <p class="eyebrow">07</p>
             <h2>Contact</h2>
           </div>
           <div class="section-body">
@@ -575,6 +531,7 @@
                 <p class="row-title row-links">
                   <a class="link" href="https://scholar.google.com/citations?user=p_RX_zcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
                   <a class="link" href="https://www.linkedin.com/in/narek-harutyunyan-428069233" target="_blank" rel="noopener">LinkedIn</a>
+                  <a class="link" href="https://x.com/NarekHaruty" target="_blank" rel="noopener">X</a>
                   <a class="link" href="assets/Harutyunyan_Narek_CV.pdf" target="_blank" rel="noopener">Curriculum vitae (PDF)</a>
                 </p>
               </li>
